@@ -10,20 +10,12 @@ Save the file with .cir extension.
 Simulate and run the program and observe the output.
 OBSERVATION:
 After simulating the voltage-divider biased BJT circuit in LTspice, record the DC operating-point values obtained from the simulation. Enter the actual values displayed by LTspice.
-S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
-1								
-2								
-3								
-4								
-5								
-6								
-7								
-8								
-9								
-10								
+
 
 
 Simulation Results :
+<img width="1068" height="637" alt="image" src="https://github.com/user-attachments/assets/83eab2a1-93df-424a-b2d4-6c5d60916ce4" />
+
 
 
 
